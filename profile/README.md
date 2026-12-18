@@ -18,8 +18,9 @@ It works with Claude Code, Codex, Cursor, OpenCode, Pi and other coding agents.
 - [Download the app](https://github.com/antiburn/antiburn/releases/latest), or run `brew install --cask antiburn/tap/antiburn` on macOS.
 - Read the [project overview](https://github.com/antiburn/antiburn#readme) and the [docs](https://antiburn.com/docs/?utm_source=github&utm_medium=profile&utm_campaign=org-readme).
 - See what it does [for your role](https://antiburn.com/?utm_source=github&utm_medium=profile&utm_campaign=org-readme): developers, engineering managers, engineering leaders and executives.
-- Tune your agent with the [config guides](https://antiburn.com/guides/?utm_source=github&utm_medium=profile&utm_campaign=org-readme) for Claude Code, Codex and Pi.
-- Read the [blog](https://antiburn.com/blog/?utm_source=github&utm_medium=profile&utm_campaign=org-readme) and the [release notes](https://antiburn.com/release-notes/?utm_source=github&utm_medium=profile&utm_campaign=org-readme).
+- Tune your agent with the [config guides](https://antiburn.com/guides/?utm_source=github&utm_medium=profile&utm_campaign=org-readme) for Claude Code, Codex, and Pi.
+- Read what we've learned about token burn in [resources](https://antiburn.com/resources/?utm_source=github&utm_medium=profile&utm_campaign=org-readme).
+- See what's new in the [release notes](https://antiburn.com/release-notes/?utm_source=github&utm_medium=profile&utm_campaign=org-readme).
 
 ## Get involved
 
