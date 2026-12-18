@@ -23,7 +23,7 @@ It works with Claude Code, Codex, Cursor, OpenCode, Pi and other coding agents.
 
 ## Get involved
 
-- Join the [antiburn Slack](https://antiburn.com/slack/?utm_source=github&utm_medium=profile&utm_campaign=org-readme) to ask questions and share fixes.
+- [Join the community](https://antiburn.com/slack/?utm_source=github&utm_medium=profile&utm_campaign=org-readme) on Slack to ask questions, share fixes and see how others use antiburn.
 - Follow the [contribution guide](https://github.com/antiburn/antiburn/blob/main/CONTRIBUTING.md).
 - Request support through the [public support paths](https://github.com/antiburn/antiburn/blob/main/SUPPORT.md).
 - Report vulnerabilities through the [private security process](https://github.com/antiburn/antiburn/security/policy).
